@@ -133,7 +133,7 @@ Processing **long-form transcripts** with LLMs like Gemini is computationally ex
 | Scalability     | Linear          | Overfetch + normalization      | Efficient               |
 | Visualization   | None            | Interactive graph              | Debuggable, transparent |
 
----
+
 
 ## 📈 Development Timeline & Milestones
 

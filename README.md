@@ -87,6 +87,7 @@ Processing **long-form transcripts** with LLMs like Gemini is computationally ex
 | PyPI Package       | ✅ Complete | Published as `echogem`        |
 | Cross-Platform     | ✅ Complete | Works on Win/macOS/Linux      |
 
+
 ### Live Features
 
 * Transcript ingestion & chunking
